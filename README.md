@@ -69,10 +69,10 @@ This allows visual comparison of model performance.
 ---
 
 ##  How to Run
+1. pip install numpy pandas scikit-learn matplotlib
 
-1. Clone the repository:
+2. Clone the repository:
 ```bash
 git clone https://github.com/Ali-RF92/ML---Breast-Canser.git
 
-```bash
-2. pip install numpy pandas scikit-learn matplotlib
+
